@@ -4,6 +4,7 @@ The following is the complete architecture for our App. We however will most lik
 - [Core] User Interaction (Like, Comment)
 - Restaurant Integration
 - Meal Recommendation
+- Calorie Tracking
 We have also chosen to go towards a more service-oriented architecture. As such, we'll be adding components as needed during the implementation of a given feature.
 
 ## Layered Architecture Model
