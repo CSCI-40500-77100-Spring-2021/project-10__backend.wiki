@@ -6,6 +6,23 @@ The following is the complete architecture for our App. We however will most lik
 - Meal Recommendation
 - Calorie Tracking
 
+## Architectural Constraints
+### Nonfunctional Product Characteristics
+- Performance is essential for user interactions
+- Cost-Effective cause we are broke
+- Security
+### Product Lifetime
+- Evolving Architecture: As we are taking an incremental approach in building feature, the software should support the ability to add new modules easily
+### Software Reuse
+- Using 3rd part libraries to speed up development
+- Glide for handling Android Image Handling
+- Express for handling API Routing
+### Number of users
+- Once a social network starts growing, it tends to experience exponential growth. As such, the software should be elastic
+- Software should be scalable with user growth as no one likes a slow social media
+### Software Compatibility
+- No plans for integrating additional software, as such, this isn't important
+
 We have also chosen to go towards a more service-oriented architecture. As such, we'll be adding components and resources as needed during the implementation of a given feature.
 
 ## Architecture Layers
