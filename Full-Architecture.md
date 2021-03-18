@@ -28,4 +28,4 @@ We have also chosen to go towards a more service-oriented architecture. As such,
 ## Architecture Layers
 ![Layered_Arch_Model](https://user-images.githubusercontent.com/32282010/111559101-4b058900-8766-11eb-8187-873d4ea85c39.jpg)
 ## Architecture Diagram
-![Architecture](https://lh3.googleusercontent.com/OZWFSfvRKy7XugpEmvXlEYqOpUfnZ5Vf8EJz3HlVN0VN1Mfiv7L1-Xlkzp2dILNwrijyBDVVv45oWw=w2048-h1219-rw)
+![Architecture](https://previews.dropbox.com/p/thumb/ABH2-sYO0jEtGDhr8WHZTLl92uN7yVZsFpm9B0y3Ee6XvTIE0uWjjqTrMCKWQ3-XZ4PwtKfI1Wm0f0YQMa55iHyGv4AE0fd1ib__uKBQOCZZmlhVa80egXUJzIIe-bF45lgGuUU3vibEVY2NsCFGQ5ogQETXl41vJcLLTwWz6RStX05nu4Zmf3MOUzoYmt2SsmhlIeoWp691aCxOfrk8ZHssPPEkF5PTLNGUnt3hdBA_DRA2e5DwutkuCX4m1FMNjTjha-PEUGUZjAEcpuz6w7935s0h48MRjji2u5ukKHgCgO9fFi-Wqi_CjKIgzqK7FR9qryJHFjvwbG-Bn1BdB_wVKMpzlr4cIEAoKnVG2qHZVQ/p.png?fv_content=true&size_mode=5)
