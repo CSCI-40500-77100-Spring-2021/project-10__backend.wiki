@@ -63,7 +63,7 @@ Each token has a lifespan of 1 hour so I am not able to add a valid token in thi
 
 **Steps:**
 
-1. Clone our repository: `git clone [https://github.com/CSCI-40500-77100-Spring-2021/project-10__backend.git](https://github.com/CSCI-40500-77100-Spring-2021/project-10__backend.git)`
+1. Clone our repository: `git clone https://github.com/CSCI-40500-77100-Spring-2021/project-10__backend.git`
 2. Navigate to scripts directory: `cd project-10__backend/scripts`
 3. Install dependencies: `yarn install`
 4. Create a `.env` file in the root of the scripts directory and the following
