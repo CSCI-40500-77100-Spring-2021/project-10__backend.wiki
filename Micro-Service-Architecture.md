@@ -2,7 +2,7 @@
 
 ## Diagram
 
-![Microservice%207aa3973839bf41bd85374b10f72df161/MealSnapArchitecture-Micro_Service_Architecture_(2).png](Microservice%207aa3973839bf41bd85374b10f72df161/MealSnapArchitecture-Micro_Service_Architecture_(2).png)
+![Microservice Diagram](https://shikdershare.s3.amazonaws.com/csci_40500__microservice_diagram.png)
 
 ## Description of Services
 
@@ -88,8 +88,7 @@ You will need to provider a valid authorization header to make a request.
 
 **Example**:
 
-![Microservice%207aa3973839bf41bd85374b10f72df161/Untitled.png](Microservice%207aa3973839bf41bd85374b10f72df161/Untitled.png)
-
+![postman preview](https://shikdershare.s3.amazonaws.com/csci_40500__microservice_diagram__postman.png)
 **Postman Collection File:** 
 
 [MealSnapMicroServiceAssignment.postman_collection.json](https://drive.google.com/file/d/1H2r3UqVE3SLpI0ZONPpUnZSSwPjqiDVp/view?usp=sharing)
