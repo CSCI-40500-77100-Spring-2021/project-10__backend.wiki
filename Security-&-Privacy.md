@@ -16,8 +16,13 @@ _Code Snippet_
 
 
 ## Data In Transit Encrypted 
+All of our data in transit is encrypted. We use HTTPS Protocol for all communications.
 
+Hypertext Transfer Protocol Secure (HTTPS) is used for secure communication, the communication protocol implemented is encrypted using ... . 
 
+HTTPS Protocols provide authentication of accesssed source and protection of privacy and integrity of exchanged data while it is in transit as it is bidirectionally encrypted between a client and server. It protects users against man-in-the-middle attacks, eavesdropping and tampering.
 
-## HTTPS Protocol for all communications 
+- Are we using symmetric encryption or asymmetric? Do we use SSL or TSL?
+- What hashing algorithm does this use?
+
 
