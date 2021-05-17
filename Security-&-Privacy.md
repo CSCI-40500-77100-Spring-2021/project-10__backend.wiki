@@ -13,8 +13,15 @@ SignedHeaders=host;range;x-amz-date,
 Signature=fe5f80f77d5fa3beca038a248ff027d0445342fe2855ddc963176630326f1024
 ```
 
+The first line pertaining to authorization is the algorithm that was used to calculate the signature, where AWS4 is the signature version and HMAC-SHA256 is the signing algorithm.
 
+The second line pertaining to credentials is the access key ID and the scope information, that includes the date, region, and service used to calculate the signature.
 
+The third line is a list of request headers that includes header names in lowercase separated by semicolons.
+
+The fourth line is a 256-bit signature that is expressed as 64 hex characters. This may vary depending on how the payload is decided to be transferred.
+
+To learn about this and more check out the official documentation at: [AWS Signature 4](https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-auth-using-authorization-header.html#sigv4-auth-header-overview)
 
 
 ## Data In Transit Encrypted 
