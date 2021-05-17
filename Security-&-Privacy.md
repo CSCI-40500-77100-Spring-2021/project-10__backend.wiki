@@ -27,12 +27,10 @@ To learn about this and more check out the official documentation at: [AWS Signa
 ## Data In Transit Encrypted 
 All of our data in transit is encrypted. We use HTTPS protocol for all communications.
 
-Hypertext Transfer Protocol Secure (HTTPS) is used for secure communication, the communication protocol implemented is encrypted using ... . 
+Hypertext Transfer Protocol Secure (HTTPS) is used for secure communication, the communication protocol implemented is encrypted using TLS. 
 
-HTTPS Protocols provide authentication of accessed source and protection of privacy and integrity of exchanged data while it is in transit as it is bidirectionally encrypted between a client and server. It protects users against man-in-the-middle attacks, eavesdropping, and tampering.
+HTTPS Protocols provide authentication of accessed source and protection of privacy and integrity of exchanged data while it is in transit as it is bidirectionally encrypted between a client and server. It protects users against man-in-the-middle attacks, eavesdropping, and tampering. We are using asymmetric encryption that is done at the transport layer, aka Transport Layer Security (TLS).
 
-- Are we using symmetric encryption or asymmetric? Do we use SSL or TSL?
-- What hashing algorithm does this use?
 
 
 ### Cognito JWT Token
