@@ -28,8 +28,8 @@ HTTPS Protocols provide authentication of accessed source and protection of priv
 - What hashing algorithm does this use?
 
 
-### JWT Token
-JWT Tokens are used for authentication purposes with every request.
+### Cognito JWT Token
+Cognito JWT Tokens are used for authentication purposes with every request. This token is passed as an authorization header.
 
 An example of its use:
 ```
